@@ -85,7 +85,7 @@ export async function pollAllStores({ dryRun = ENV.dryRun } = {}) {
   let callCount = 0;
   let storeCount = 0;
   for (const store of ACTIVE_STORES) {
-    if (!store.gbpLocationId) continue;
+    if (!store.gbpLocationId || store.skipReply) continue;
     if (storeCount > 0) await sleep(STORE_FETCH_DELAY_MS);
     storeCount++;
     const reviews = await gbp.listReviews(store);
