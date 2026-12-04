@@ -29,6 +29,6 @@
     { "code": "SRT",  "name": "Surat",         "state": "Gujarat",      "active": true,  "gbpLocationId": "10016710587852610344",   "managerEmail": "", "managerWhatsApp": "" },
     { "code": "THN",  "name": "Thane",         "state": "Maharashtra",  "active": true,  "gbpLocationId": "9291677129020056571",    "managerEmail": "", "managerWhatsApp": "" },
     { "code": "UDR",  "name": "Udaipur",       "state": "Rajasthan",    "active": true,  "gbpLocationId": "7557608180185318273",    "managerEmail": "", "managerWhatsApp": "" },
-    { "code": "KOT",  "name": "Knockout",      "state": "West Bengal",  "active": true,  "gbpLocationId": "02281485507993141541",   "skipReply": true,  "managerEmail": "", "managerWhatsApp": "" }
+    { "code": "KOT",  "name": "Knockout",      "state": "West Bengal",  "active": true,  "gbpLocationId": "3876309251588535526",   "skipReply": true,  "managerEmail": "", "managerWhatsApp": "" }
   ]
 }
